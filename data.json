@@ -1,5 +1,5 @@
 {
-  "last_updated": "08 Dec 2026, 10:01 WIB",
+  "last_updated": "08 Dec 2026, 14:01 WIB",
   "items": [
     {
       "ID_Lot": "6e40e26a-0d69-4adb-b68d-134c59859ae8",
@@ -39948,7 +39948,7 @@
       "KPKNL Penyelenggara": "KPKNL Bukittinggi",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/09/23/3c2aa327-1014-46fd-9521-536f6ecfa391-6ab36e7ddf0b4385732474.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/6705284a-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/53fb9a34-2e2e-4bd3-ad3e-49f3791c789c",
-      "Status": "aktif",
+      "Status": "selesai",
       "No": 2350
     },
     {
@@ -40271,7 +40271,7 @@
       "KPKNL Penyelenggara": "KPKNL Banda Aceh",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/11/19/whatsapp-image-2026-11-19-at-10-43-21-6afe736972f96782043963.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/67051f1c-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/7c223ebd-6235-4d2d-b07c-265e40808776",
-      "Status": "aktif",
+      "Status": "selesai",
       "No": 2369
     },
     {
@@ -40713,7 +40713,7 @@
       "KPKNL Penyelenggara": "KPKNL Palu",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/11/18/1-6afd8965a2b71678896594.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/67062704-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/d6fb8dae-7d53-4312-9c5f-606b894e0e2d",
-      "Status": "selesai",
+      "Status": "aktif",
       "No": 2395
     },
     {
@@ -40832,7 +40832,7 @@
       "KPKNL Penyelenggara": "KPKNL Palu",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/11/19/1-6afe5c1547683905267210.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/67062704-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/2dc17797-2951-40ea-b3c1-9ee48b4db126",
-      "Status": "selesai",
+      "Status": "aktif",
       "No": 2402
     },
     {
@@ -40900,7 +40900,7 @@
       "KPKNL Penyelenggara": "KPKNL Palu",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/11/19/1-6afe68a75dc17639923783.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/67062704-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/a4ecadfc-9698-4bc0-be6a-495f3e9d5330",
-      "Status": "selesai",
+      "Status": "aktif",
       "No": 2406
     },
     {
@@ -42504,16 +42504,16 @@
     {
       "ID_Lot": "ec61e841-754b-4dec-82a0-47815a4985ad",
       "Nama / Unit Kendaraan": "MOBIL BARANG DUMP TRUCK di Kab. Kulon Progo",
-      "Tahun Pembuatan": "-",
-      "Nomor Polisi": "-",
-      "Warna": "-",
+      "Tahun Pembuatan": "2003",
+      "Nomor Polisi": "AB 8165 CC",
+      "Warna": "KUNING KOMBINASI",
       "Nomor Rangka": "-",
       "Nilai Limit (Rp)": "46,100,000",
       "Uang Jaminan (Rp)": "9,220,000",
-      "Batas Penawaran": "-",
-      "Batas_ISO": "-",
+      "Batas Penawaran": "18 Desember 2026 09:00 WIB",
+      "Batas_ISO": "2026-12-18T09:00:00+07:00",
       "KPKNL Penyelenggara": "KPKNL Yogyakarta",
-      "Link Foto": "-",
+      "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/10/20/img20260415095959-6ad6e1e4c1674938260821.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/6705f6c6-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/ec61e841-754b-4dec-82a0-47815a4985ad",
       "Status": "aktif",
       "No": 2501
@@ -42685,7 +42685,7 @@
       "KPKNL Penyelenggara": "KPKNL Palu",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/11/19/1-6afe7200f329a695382755.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/67062704-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/419bd06c-c7ab-4eeb-9ba6-249ccdb1eda7",
-      "Status": "aktif",
+      "Status": "selesai",
       "No": 2511
     },
     {
