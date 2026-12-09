@@ -1,5 +1,5 @@
 {
-  "last_updated": "09 Dec 2026, 10:01 WIB",
+  "last_updated": "09 Dec 2026, 14:01 WIB",
   "items": [
     {
       "ID_Lot": "6e40e26a-0d69-4adb-b68d-134c59859ae8",
@@ -41155,7 +41155,7 @@
       "KPKNL Penyelenggara": "KPKNL Batam",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/10/28/whatsapp-image-2026-10-23-at-15-12-46-6ae168e27c2e0092828369.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/670529d0-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/46ab2cd8-58d9-4b74-bf13-a45e43c6f2c3",
-      "Status": "aktif",
+      "Status": "selesai",
       "No": 2421
     },
     {
@@ -41359,7 +41359,7 @@
       "KPKNL Penyelenggara": "KPKNL Makassar",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/11/30/whatsapp-image-2026-11-02-at-15-01-40-6b0d488934ce9934666211.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/67061dea-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/014a350e-cc87-4bae-aaf0-a9d89f6be5ba",
-      "Status": "selesai",
+      "Status": "aktif",
       "No": 2433
     },
     {
@@ -41784,7 +41784,7 @@
       "KPKNL Penyelenggara": "KPKNL Sorong",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/10/29/screenshot-2026-10-29-113330-6ae2fed53931d635690465.png",
       "Link Katalog": "https://lelang.go.id/kpknl/67062c90-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/eb8720a6-bbcc-45fb-98b2-fa5940bc2313",
-      "Status": "selesai",
+      "Status": "aktif",
       "No": 2458
     },
     {
@@ -41937,7 +41937,7 @@
       "KPKNL Penyelenggara": "KPKNL Sorong",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/10/29/screenshot-2026-10-29-114228-6ae3023ed9c23405749111.png",
       "Link Katalog": "https://lelang.go.id/kpknl/67062c90-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/30d77187-32cb-4bc1-bf71-0f17ecc38885",
-      "Status": "selesai",
+      "Status": "aktif",
       "No": 2467
     },
     {
@@ -41954,7 +41954,7 @@
       "KPKNL Penyelenggara": "KPKNL Sorong",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/10/29/screenshot-2026-10-18-203800-6ae2e9e2b1f1b716392563.png",
       "Link Katalog": "https://lelang.go.id/kpknl/67062c90-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/2dc3a2b2-12bb-4d48-be4e-576500a2601b",
-      "Status": "aktif",
+      "Status": "selesai",
       "No": 2468
     },
     {
@@ -43246,7 +43246,7 @@
       "KPKNL Penyelenggara": "KPKNL Purwokerto",
       "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/12/04/whatsapp-image-2026-11-27-at-10-48-21-6b12627ad0bf0469993772.jpg",
       "Link Katalog": "https://lelang.go.id/kpknl/6705f8d8-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/e784d2fd-0d4b-4619-b69e-efb48ccabb52",
-      "Status": "aktif",
+      "Status": "selesai",
       "No": 2544
     },
     {
@@ -43627,15 +43627,15 @@
       "ID_Lot": "8982bd0f-e803-4b8c-8032-261a6a8c951f",
       "Nama / Unit Kendaraan": "Truck jenis Hino Lohan TI dengan kabin di Kab. Muaro Jambi",
       "Tahun Pembuatan": "-",
-      "Nomor Polisi": "BH 8689 MV",
-      "Warna": "HIJAU",
+      "Nomor Polisi": "-",
+      "Warna": "-",
       "Nomor Rangka": "-",
       "Nilai Limit (Rp)": "244,338,000",
       "Uang Jaminan (Rp)": "122,169,000",
-      "Batas Penawaran": "15 Desember 2026 14:00 WIB",
-      "Batas_ISO": "2026-12-15T14:00:00+07:00",
+      "Batas Penawaran": "-",
+      "Batas_ISO": "-",
       "KPKNL Penyelenggara": "KPKNL Jambi",
-      "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/10/08/1-ilham-putra-bh-8689-mv-6ac716f197b1f169120042.jpg",
+      "Link Foto": "-",
       "Link Katalog": "https://lelang.go.id/kpknl/67052d0e-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/8982bd0f-e803-4b8c-8032-261a6a8c951f",
       "Status": "aktif",
       "No": 2567
@@ -45152,6 +45152,40 @@
       "Link Katalog": "https://lelang.go.id/kpknl/6705ac0c-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/871b3c11-a617-44a7-8c95-67c095356f64",
       "Status": "aktif",
       "No": 2656
+    },
+    {
+      "ID_Lot": "c048436a-08f9-42bb-b3db-711b1f22530a",
+      "Nama / Unit Kendaraan": "3 kendaraan bermotor di Kota Adm. Jakarta Pusat",
+      "Tahun Pembuatan": "2005",
+      "Nomor Polisi": "B 9632 HQ",
+      "Warna": "HITAM",
+      "Nomor Rangka": "MHF31KF60500043612",
+      "Nilai Limit (Rp)": "80,782,000",
+      "Uang Jaminan (Rp)": "80,782,000",
+      "Batas Penawaran": "16 Desember 2026 10:30 WIB",
+      "Batas_ISO": "2026-12-16T10:30:00+07:00",
+      "KPKNL Penyelenggara": "KPKNL Jakarta II",
+      "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/12/02/screenshot-2026-12-02-at-15-28-08-6b0fd7974e87c726151092.png",
+      "Link Katalog": "https://lelang.go.id/kpknl/67053a38-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/c048436a-08f9-42bb-b3db-711b1f22530a",
+      "Status": "aktif",
+      "No": 2657
+    },
+    {
+      "ID_Lot": "8fdd586e-ddab-412c-92fd-d688fb8c3b0f",
+      "Nama / Unit Kendaraan": "2 kendaraan bermotor di Kota Adm. Jakarta Selatan",
+      "Tahun Pembuatan": "2006",
+      "Nomor Polisi": "B 1866 FQ",
+      "Warna": "HITAM METALIK",
+      "Nomor Rangka": "MHFXW42GX62078303",
+      "Nilai Limit (Rp)": "88,024,000",
+      "Uang Jaminan (Rp)": "88,024,000",
+      "Batas Penawaran": "16 Desember 2026 10:30 WIB",
+      "Batas_ISO": "2026-12-16T10:30:00+07:00",
+      "KPKNL Penyelenggara": "KPKNL Jakarta II",
+      "Link Foto": "https://file.lelang.go.id/lelang/photo_barang/2026/12/02/whatsapp-image-2026-12-02-at-14-59-46-6b0fd50b8d73b584494157.jpg",
+      "Link Katalog": "https://lelang.go.id/kpknl/67053a38-f64f-11ed-b3e2-5620a0c2ec5a/detail-auction/8fdd586e-ddab-412c-92fd-d688fb8c3b0f",
+      "Status": "aktif",
+      "No": 2658
     }
   ]
 }
